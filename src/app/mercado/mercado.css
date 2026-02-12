@@ -1,0 +1,84 @@
+.grid-criptos {
+  display: grid;
+  /* Forzamos una sola columna */
+  grid-template-columns: 1fr; 
+  gap: 20px;
+  padding: 20px;
+  /* Opcional: limitar el ancho máximo para que no se vean gigantes en PC */
+  max-width: 500px;
+  margin: 0 auto;
+  
+}
+
+:host {
+  display: block;
+  min-height: 100vh;
+  /* Elige un color que contraste con el anterior, por ejemplo un azul noche profundo */
+  background-color: #0f172a; 
+  
+  /* Aquí puedes aplicar los cuadros que pediste antes con un color diferente */
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+/* ESTILO DE ALERTA DINÁMICA */
+.alerta-activa {
+  background-color: #ffebee;
+  border-color: #f44336;
+  transform: scale(1.05);
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0px rgba(244, 67, 54, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(244, 67, 54, 0); }
+  100% { box-shadow: 0 0 0 0px rgba(244, 67, 54, 0); }
+}
+
+.precio { font-weight: bold; font-size: 1.2rem; }
+.msj-alerta { color: #f44336; font-weight: bold; margin-top: 10px; }
+
+.btn-regresar {
+  background-color: transparent;
+  color: #f3ba2f;
+  border: 1px solid #f3ba2f;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.btn-regresar:hover {
+  background-color: #f3ba2f;
+  color: #000;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(5px); }
+  50% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+/* ESTILO CUANDO TODO ESTÁ BAJO CONTROL */
+.estado-seguro {
+  border-color: #014e07; /* Verde */
+  background-color: #014e07; /* Un verde muy clarito de fondo */
+}
+
+.estado-seguro .precio {
+  color: #fdfffe; /* Texto del precio en verde oscuro */
+}

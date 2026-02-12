@@ -1,0 +1,30 @@
+<div class="mercado-container">
+  <button class="btn-regresar" (click)="irAlInicio()">
+    ← Salir al Inicio
+  </button>
+
+  <h2 style="color: white; text-align: center;">Panel de Trading en Vivo 💹</h2>
+  
+  <div class="grid-criptos">
+    @for (cripto of criptos(); track cripto.id) {
+      <div class="card" 
+           [class.alerta-activa]="cripto.precio > cripto.umbral"
+           [class.estado-seguro]="cripto.precio <= cripto.umbral">
+        
+        <h3 style="color: white;">{{ cripto.nombre }}</h3>
+        <p class="precio">Precio: ${{ cripto.precio | number:'1.2-2' }}</p>
+        
+        <label style="color: white;">Alertar si supera los:</label>
+        <input type="number" [(ngModel)]="cripto.umbral" class="input-umbral">
+        
+        @if (cripto.precio > cripto.umbral) {
+          <p class="msj-alerta">⚠️ ¡UMBRAL SUPERADO!</p>
+        } @else {
+          <p style="color: #4caf50; font-size: 0.8rem; margin-top: 10px;">
+            ✅ Precio estable
+          </p>
+        }
+      </div>
+    }
+  </div>
+</div>

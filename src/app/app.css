@@ -1,0 +1,158 @@
+.contenedor-principal {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  padding: 40px;
+  background-color: #f4f7f6;
+  min-height: 100vh; 
+  margin: 0;
+  min-height: 100vh;
+  background-color: #1a1a1a; /* Tu color oscuro de fondo */
+  
+  /* Creamos los cuadros con gradientes lineales */
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  
+  /* Definimos el tamaño de los cuadros (puedes ajustarlo) */
+  background-size: 50px 50px;
+
+  /* ... tus otros estilos ... */
+  padding: 5vh 5%; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box; /* Fundamental para que el padding no rompa el ancho */
+}
+
+
+.titulo-cripto {
+  color: #0c78e4;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+  font-size: clamp(2rem, 8vw, 4.5rem); /* Se ajusta solo: mínimo 2rem, máximo 4.5rem */
+  margin-bottom: 5vh; /* En lugar de 150px */
+  width: 100%;
+}
+
+.acciones {
+  margin-bottom: 40px;
+}
+
+/* Estilo de botones */
+.btn {
+  padding: 12px 25px;
+  margin: 0 10px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.btn-primario {
+  background-color: #f1b900; /* Color Bitcoin */
+  color: white;
+}
+
+
+/* Estilo del cuadro (Card) */
+.tarjeta-usuario {
+  margin-top: 50px; /* Reducido de 200px */
+  padding: 20px;    /* Padding uniforme */
+  display: block;   /* Cambiado de inline-block para mejor control */
+  width: 90%;       /* Ocupa casi todo el ancho en móvil */
+  max-width: 400px; /* Pero no crece más de 400px en escritorio */
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+.etiqueta {
+  color: #070707;
+  font-size: 1.5rem;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.nombre-persona {
+  color: #050505;
+  margin: 5px 0 0 0;
+}
+
+.contenedor-principal {
+  text-align: center;
+  padding: 250px;
+  background-color: #2b2e2d;
+  font-family: sans-serif;
+}
+
+.titulo-cripto { 
+  color: #0c78e4;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.2);}
+
+.btn {
+  padding: 20px 20px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  border: none;
+}
+
+.btn-primario { background-color: #D4AF37; color: dorado;
+  box-shadow: 0 4px 15px rgba(255, 193, 7, 0.3); 
+  transition: transform 0.2s;
+  transform: translateY(-2px); 
+  box-shadow: 0 6px 20px rgba(255, 193, 7, 0.5);
+   box-shadow: 
+    0 10px 20px rgba(247, 246, 246, 0.4),  /* Sombra principal oscura */
+    0 6px 6px rgba(248, 246, 246, 0.3);    /* Sombra de apoyo para mayor realismo */
+ }
+ 
+ 
+
+.tarjeta-usuario {
+  margin-top: 200px;
+  border: 1px solid #ddd;
+  padding: 2px 100px;
+  display: inline-block;  
+  background: #5d6486;  
+  box-shadow: 
+    0 10px 20px rgba(247, 246, 246, 0.4),  /* Sombra principal oscura */
+    0 6px 6px rgba(248, 246, 246, 0.3);    /* Sombra de apoyo para mayor realismo */ 
+}
+
+ 
+/* Para pantallas menores a 768px (Tablets y Celulares) */
+@media (max-width: 768px) {
+  .contenedor-principal {
+    padding: 20px 10px;
+  }
+
+  .titulo-cripto {
+    margin-bottom: 30px;
+  }
+
+  .acciones {
+    display: flex;
+    flex-direction: column; /* Botones uno arriba del otro */
+    gap: 15px;
+    width: 100%;
+  }
+
+  .btn {
+    margin: 0;
+    width: 100%; /* Botones de ancho completo para facilitar el clic */
+  }
+
+  .tarjeta-usuario {
+    margin-top: 40px;
+    padding: 15px;
+  }
+}
+
+
+

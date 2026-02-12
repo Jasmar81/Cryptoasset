@@ -1,0 +1,19 @@
+<main class="main">
+  @if (enInicio()) {
+    <div class="contenedor-principal">
+      <h1 class="titulo-cripto">NeoTrade</h1>
+      <div class="acciones">
+        <button class="btn btn-primario" (click)="irAlMercado()">Cryptoasset Monitoring</button>        
+      </div>
+      <div class="tarjeta-usuario">
+        <p class="etiqueta">Creadores:</p>
+        <h4 class="nombre-persona">{{ nombreUsuario }}</h4>
+        <h4 class="segundoUsuario">{{ segundoUsuario }}</h4>
+        <h4 class="tercerUsuario">{{ tercerUsuario }}</h4>
+      </div>
+    </div>
+  }
+
+  <router-outlet></router-outlet>
+</main>
+
